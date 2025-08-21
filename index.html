@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <title>Online Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+  <div class="navbar">
+    <div class="logo">
+      <a href="#">ShopSite</a>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Ana Səhifə</a></li>
+        <li><a href="#">Geyim</a></li>
+        <li><a href="#">Ayaqqabı</a></li>
+        <li><a href="#">Elektronika</a></li>
+        <li><a href="#">Aksesuar</a></li>
+        <li><a href="#">Əlaqə</a></li>
+      </ul>
+    </nav>
+    <div class="cart">
+      <a href="#">🛒 Səbət <span id="cart-count">0</span></a>
+    </div>
+  </div>
+</header>
+
+  <h1>Məhsullar</h1>
+
+  <div class="filters">
+    <select id="categoryFilter">
+      <option value="">Bütün Kateqoriyalar</option>
+      <option value="Shoes">Ayaqqabı</option>
+      <option value="Clothes">Geyim</option>
+      <option value="Electronics">Elektronika</option>
+      <option value="Accessories">Aksesuar</option>
+    </select>
+
+    <select id="colorFilter">
+      <option value="">Bütün Rənglər</option>
+      <option value="Black">Qara</option>
+      <option value="White">Ağ</option>
+      <option value="Blue">Mavi</option>
+      <option value="Brown">Qəhvəyi</option>
+      <option value="Silver">Gümüşü</option>
+    </select>
+  </div>
+
+  <div id="products" class="products"></div>
+  <footer>
+  <div class="footer-container">
+    <p>&copy; 2025 Online Shop. Bütün hüquqlar qorunur.</p>
+    <div class="socials">
+      <a href="#">Facebook</a> |
+      <a href="#">Instagram</a> |
+      <a href="#">Twitter</a>
+    </div>
+  </div>
+</footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
